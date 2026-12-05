@@ -5,7 +5,7 @@
 
 ## Experience:
 
-$\color{#0052FF}{\large\textbf{Coinbase}}$ (until 06/26)
+$\color{#0052FF}{\Large\textbf{Coinbase}}$ (until 06/26)
 - Smart Wallet backend infra [@Base](https://github.com/base), Go/Rust
 
 ## Recognition:
