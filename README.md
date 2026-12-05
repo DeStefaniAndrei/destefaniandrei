@@ -1,6 +1,6 @@
 # Yo I'm Andrei 👋
 
-## 📍 Cambridge | Backend & DeFi engineer
+### 📍 Cambridge | Backend & DeFi engineer
 
 ## Experience:
 
@@ -13,10 +13,10 @@ Six consecutive hackathon wins, $40k+ in prizes
 
 - 🇰🇷 **Hyperliquid's first hackathon** ($2.5k): judged by Jeff Yan. Cross-chain orders in ~100 ms. [HyperFlash](https://wublockchain.medium.com/hyperliquid-korea-hackathon-wrap-up-a-quick-look-at-13-winning-projects-8c613b14085c#:~:text=6th%20Place%3A-,HyperFlash,-Project%20Positioning%3A%20A)
 - 🇦🇷 **ETHGlobal** ($10k+): Shared liquidity protocol, later a startup. [Aqua0](https://aqua0.xyz/)
-- 🇺🇸 **ETHGlobal** ($10k+): Coinbase track and ETHGlobal prizes. ~20x faster x402 settlement. [X402-Flash](https://ethglobal.com/showcase/x402-flash-yj9wd)
-- 🇸🇬 **Token2049** ($2k): finalist and Polkadot prize. Cross-chain micropayments. [MicroPay](https://x.com/AndreiDeStefani/status/1973793332846604616)
-- 🇫🇷 **Chiliz** ($15k): 1st place. Sports prediction dApp. [MatchMind](https://github.com/DeStefaniAndrei/MatchMind)
-- 🇩🇪 **Polkadot Web3 Summit** ($3k): 1st place. Prediction market. [CurveCast](https://github.com/DeStefaniAndrei/CurveCast)
+- 🇺🇸 **ETHGlobal** ($10k+): ~20x faster x402 settlement. [X402-Flash](https://ethglobal.com/showcase/x402-flash-yj9wd)
+- 🇸🇬 **Token2049** ($2k): Cross-chain micropayments. [MicroPay](https://x.com/AndreiDeStefani/status/1973793332846604616)
+- 🇫🇷 **Chiliz** ($15k): Sports prediction dApp. [MatchMind](https://github.com/DeStefaniAndrei/MatchMind)
+- 🇩🇪 **Polkadot Web3 Summit** ($3k): Prediction market. [CurveCast](https://github.com/DeStefaniAndrei/CurveCast)
 
 ## Skills
 
