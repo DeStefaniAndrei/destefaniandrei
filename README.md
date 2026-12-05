@@ -4,7 +4,7 @@
 
 ## Experience:
 
-**Coinbase/Base** (until 06/26)
+$\color{#0052FF}{\textbf{Coinbase}}$ **/ Base** (until 06/26)
 - Smart Wallet backend infra, Go/Rust
 
 ## Recognition:
