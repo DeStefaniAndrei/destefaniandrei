@@ -1,4 +1,4 @@
-# Andrei
+# Yo I'm Andrei 👋
 
 ### Backend & DeFi engineer | Cambridge
 
