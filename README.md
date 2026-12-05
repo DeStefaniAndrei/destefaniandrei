@@ -1,13 +1,13 @@
 # Yo I'm Andrei 👋
 
-#### 📍 Cambridge | Backend & DeFi engineer
+## 📍 Cambridge | Backend & DeFi engineer
 
-## Experience
+## Experience:
 
 **Coinbase/Base** (until 06/26)
 - Smart Wallet backend infra, Go/Rust
 
-## Recognition
+## Recognition:
 
 Six consecutive hackathon wins, $40k+ in prizes
 
