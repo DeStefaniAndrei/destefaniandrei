@@ -1,6 +1,6 @@
 # Yo I'm Andrei 👋
 
-### Backend & DeFi | 📍 Cambridge
+### Backend & DeFi, 📍 Cambridge
 
 ## Experience
 
