@@ -2,6 +2,7 @@
 
 ### 📍 Cambridge | Backend & DeFi engineer
 
+
 ## Experience:
 
 $\color{#0052FF}{\large\textbf{Coinbase}}$ (until 06/26)
