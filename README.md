@@ -1,12 +1,6 @@
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=DeStefaniAndrei&label=Profile%20views&color=blueviolet&style=flat-square" alt="Profile views" />
-</p>
-
 # Andrei
 
 ### Backend & DeFi engineer | Cambridge
-
-![Profile views](https://komarev.com/ghpvc/?username=DeStefaniAndrei&label=Profile%20views&color=blueviolet&style=flat-square)
 
 ## Experience
 
