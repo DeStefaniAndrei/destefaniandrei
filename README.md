@@ -4,7 +4,7 @@
 
 ## Experience:
 
-**Coinbase/Base** (until 06/26)
+<img src="https://cdn.simpleicons.org/coinbase/0052FF" height="18" alt="Coinbase" /> (until 06/26)
 - Smart Wallet backend infra, Go/Rust
 
 ## Recognition:
