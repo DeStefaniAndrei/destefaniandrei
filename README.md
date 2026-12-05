@@ -1,6 +1,6 @@
 # Yo I'm Andrei 👋
 
-### Backend & DeFi engineer | Cambridge
+### Backend & DeFi | 📍 Cambridge
 
 ## Experience
 
