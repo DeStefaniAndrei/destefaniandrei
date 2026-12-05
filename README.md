@@ -10,7 +10,7 @@ $\color{#0052FF}{\large\textbf{Coinbase}}$ (until 06/26)
 
 ## Recognition:
 
-Six consecutive hackathon wins, $40k+ in prizes
+Six consecutive hackathon wins, $40k+ cash won
 
 - 🇰🇷 **Hyperliquid's first hackathon** ($2.5k): judged by Jeff Yan. Cross-chain orders in ~100 ms. [HyperFlash](https://wublockchain.medium.com/hyperliquid-korea-hackathon-wrap-up-a-quick-look-at-13-winning-projects-8c613b14085c#:~:text=6th%20Place%3A-,HyperFlash,-Project%20Positioning%3A%20A)
 - 🇦🇷 **ETHGlobal** ($10k+): Shared liquidity protocol, later a startup. [Aqua0](https://aqua0.xyz/)
